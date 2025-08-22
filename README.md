@@ -33,7 +33,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Run Custom FTP Deploy
-        uses: arwebcs/FTP-Swift@v1.0.0
+        uses: ArWeb-Packages/FTP-Swift@v1.0.0
         with:
           server: ${{ secrets.FTP_HOST }}
           username: ${{ secrets.FTP_USERNAME }}
